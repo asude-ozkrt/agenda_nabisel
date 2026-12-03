@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>nabisel</title>
     <link rel="stylesheet" href="design.css">
+    <!-- defer: sayfa tamamen yüklendikten sonra JS çalışsın diye -->
+    <script src="script.js" defer></script>
 </head>
 <body>
 
 
-<!-- SOL SÜTUN PROFİL KARTI VE NAVİGASYON BÖLÜMÜ -->
+<!-- SOL SÜTUN PROFİL KARTI VE NAVİGASYON BÖLÜMÜ-->
     <aside class="left_bar">
         <header class="sitename">
             <img src="images/nabisel_logo.webp"
@@ -95,14 +97,28 @@
 
 
     <main class="main"> 
+        <h1>home</h1>
         
+        <!-- 6. haftada buraya yedi sütunlu haftalık takvim gelecek -->
     </main>
 
 
 <!-- SAĞ SÜTUN SAAT VE GÜN-->
     <aside class="right_bar">
-        <div class="clock"></div>
-        <div class="right_box"></div>
+
+        <!-- canlı saat: içini script.js dolduruyor -->
+        <div class="clock">
+            <span id="clock_time"></span>
+            <span id="clock_date"></span>
+        </div>
+
+        <!-- hızlı not kutusu -->
+        <div class="right_box">
+            <h3>quick note</h3>
+            <textarea id="quick_note" rows="5" placeholder="bir şeyler yaz..."></textarea>
+            <button id="save_note">save</button>
+            <p id="note_message"></p>
+        </div>
 
     </aside>
 

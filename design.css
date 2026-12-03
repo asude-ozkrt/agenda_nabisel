@@ -46,7 +46,7 @@ body {
     align-items: flex-start;
     border-radius: 360px; 
     border: 2px solid #4b2d7f;
-    ;
+    
     
 
 }
@@ -128,12 +128,97 @@ body {
     border-radius: 15px;
     padding: 20px;
 }
+
+/* SAĞ SÜTUN: saat ve hızlı not alt alta, aralarında boşluk var */
+.right_bar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CANLI SAAT: saat ve tarih alt alta */
 .clock {
     height: 72px;
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    color: #4b2d7f;
+    font-family: sans-serif;
 }
 
+#clock_time {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#clock_date {
+    font-size: 14px;
+    font-style: oblique;
+}
+
+/* HIZLI NOT KUTUSU */
+.right_box h3 {
+    margin-top: 0;
+    color: #4b2d7f;
+    font-family: sans-serif;
+}
+
+.right_box textarea {
+    width: 100%;
+    box-sizing: border-box;  /* padding ve kenarlık genişliğin içine , kutu taşmadan */
+    background-color: #f3f0ff;
+    border: 2px solid #4b2d7f;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: sans-serif;
+    resize: vertical;  /*  sadece yukarı aşağı boyutlandırılabilme */
+}
+
+.right_box button {
+    margin-top: 10px;
+    background-color: #4b2d7f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.right_box button:hover {
+    background-color: #6a45ad;
+}
+
+/* doğrulama mesajı: hata kırmızı, başarı yeşil */
+#note_message {
+    min-height: 18px;  /* mesaj yokken de yer kaplar*/
+    margin-bottom: 0;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.message_error {
+    color: #b00020;
+}
+
+.message_ok {
+    color: #2e7d32;
+}
+
+/* ORTA ALAN: diğer kutularla aynı kart görünümü */
+.main {
+    background-color: white;
+    border: 2px solid #4b2d7f;
+    border-radius: 15px;
+    padding: 20px;
+    min-height: 500px;
+}
+
+.main h1 {
+    margin-top: 0;
+    color: #4b2d7f;
+    font-family: sans-serif;
+}
 
 
 
