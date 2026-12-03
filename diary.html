@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>diary</title>
+    <link rel="stylesheet" href="design.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+<!-- SOL SÜTUN PROFİL KARTI VE NAVİGASYON BÖLÜMÜ -->
+    <aside class="left_bar">
+        <header class="sitename">
+            <img src="images/nabisel_logo.webp"
+                alt="Logo"
+                width="200">
+        </header>
+
+        <div class="profile_card">
+            <a href="profile.html">
+                <img src="images/profile_picture.webp"
+                alt="profile_picture"
+                width="80">
+
+                <div class="profile_info">
+                    <h2>profile name</h2>
+                    <p>mini text</p>
+                </div>
+            </a>
+        </div>
+
+        <nav class="mini_logos">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/home_logo.webp"
+                        alt="home_logo"
+                        class="icon_home">
+                    <p>home</p>
+                </a>
+            </div>
+
+            <div class="logo">
+                <a href="diary.html" class="active">
+                    <img src="images/diary_logo.webp"
+                        alt="diary_logo">
+                    <p>diary</p>
+                </a>
+            </div>
+
+            <div class="logo">
+                <a href="library.html">
+                    <img src="images/library_logo.webp"
+                        alt="library_logo">
+                    <p>library</p>
+                </a>
+            </div>
+
+            <div class="logo">
+                <a href="finance.html">
+                    <img src="images/finance_logo.webp"
+                        alt="finance_logo">
+                    <p>finance</p>
+                </a>
+            </div>
+
+            <div class="logo">
+                <a href="habits.html">
+                    <img src="images/habits_logo.webp"
+                        alt="habits_logo">
+                    <p>habits</p>
+                </a>
+            </div>
+
+        </nav>
+
+    </aside>
+
+<!-- MAIN DEGİSEN KISIM (ORTA)-->
+    <main class="main">
+        <h1>diary</h1>
+        <!-- 6. haftada buraya günlük yazma formu gelecek -->
+    </main>
+
+
+<!-- SAĞ SÜTUN SAAT VE HIZLI NOT -->
+    <aside class="right_bar">
+
+        <div class="clock">
+            <span id="clock_time"></span>
+            <span id="clock_date"></span>
+        </div>
+
+        <div class="right_box">
+            <h3>quick note</h3>
+            <textarea id="quick_note" rows="5" placeholder="bir şeyler yaz..."></textarea>
+            <button id="save_note">save</button>
+            <p id="note_message"></p>
+        </div>
+
+    </aside>
+
+</body>
+</html>
